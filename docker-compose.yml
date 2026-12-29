@@ -1,0 +1,12 @@
+services:
+  rag-citation-checker:
+    build: .
+    image: rag-citation-checker:local
+    environment:
+      RCC_DATABASE_PATH: "/data/rag-citation-checker.db"
+      RCC_LOG_LEVEL: "INFO"
+    volumes:
+      - app-data:/data
+
+volumes:
+  app-data:

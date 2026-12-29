@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rag-citation-checker"
-version = "0.1.0"
+version = "0.2.0"
 description = "Verify RAG answer citations against source documents and flag unsupported claims"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -14,3 +14,6 @@ dependencies = []
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[project.scripts]
+rag-citation-checker = "rag_citation_checker.cli:main"
